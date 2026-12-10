@@ -287,14 +287,45 @@ Full endpoint specifications are documented in [API Documentation](documentation
 
 ## Application Screenshots
 
-### 1. LeetCode-Style Coding Workspace (Monaco Editor + Judge0 Verification)
-![Coding Workspace](documentation/screenshots/coding-workspace.png)
+All screenshots below capture the **Qubiq AI** interface in Dark Mode across the complete interview lifecycle.
 
-### 2. AI Performance Report
-![Performance Report](documentation/screenshots/performance-report.png)
+### 1. Home Page (`Qubiq AI` Landing & Hero)
+![Qubiq AI Home Page](documentation/screenshots/home-page.png)
 
-### 3. Interview History & Management
+### 2. Candidate Authentication (Login & Registration)
+| Login | Registration |
+|---|---|
+| ![Qubiq AI Login Page](documentation/screenshots/login-page.png) | ![Qubiq AI Registration Page](documentation/screenshots/register-page.png) |
+
+### 3. Performance Dashboard
+![Performance Dashboard](documentation/screenshots/performance-dashboard.png)
+
+### 4. Interview Configuration
+![Interview Configuration](documentation/screenshots/interview-setup.png)
+
+### 5. Pre-Flight Camera & Microphone Device Check
+![Device Check](documentation/screenshots/device-check.png)
+
+### 6. Animated AI Question Generation Screen
+![Animated Question Generation Screen](documentation/screenshots/question-generation.png)
+
+### 7. Technical Interview Workspace
+![Technical Interview Workspace](documentation/screenshots/technical-interview.png)
+
+### 8. Coding Interview Workspace (Monaco IDE + Judge0 Console + Approach Explanation)
+![Coding Interview Workspace](documentation/screenshots/coding-interview.png)
+
+### 9. Animated Performance Report Generation Screen
+![Animated Report Generation Screen](documentation/screenshots/report-generation.png)
+
+### 10. Interview Performance Report
+![Interview Performance Report](documentation/screenshots/performance-report.png)
+
+### 11. Interview History & Management
 ![Interview History](documentation/screenshots/interview-history.png)
+
+### 12. Performance Analytics & Progress
+![Performance Analytics](documentation/screenshots/performance-analytics.png)
 
 ---
 
